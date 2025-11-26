@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pink"
+    tools:context=".RegisterPage">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/red"
+        android:elevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="sans-serif-condensed-medium"
+                android:text="Register"
+                android:textColor="@color/white"
+                android:textSize="22sp"/>
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="65dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/signup_logo"
+                android:layout_width="250dp"
+                android:layout_height="100dp"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="center"
+                android:src="@drawable/hondalogo2"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="15dp"
+                app:cardCornerRadius="25dp"
+                app:cardElevation="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_gravity="center_horizontal"
+                    android:padding="25dp"
+                    android:background="@drawable/background_boarder">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Sign Up"
+                        android:textSize="24dp"
+                        android:textAlignment="center"
+                        android:fontFamily="sans-serif-condensed-medium"
+                        android:textColor="@color/red"/>
+
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/signup_fullName"
+                        android:background="@drawable/edittext_boarder"
+                        android:layout_marginTop="20dp"
+                        android:padding="10dp"
+                        android:hint="Full Name"
+                        android:textColorHint="@color/red"
+                        android:textColor="@color/black"
+                        android:drawableLeft="@drawable/baseline_user_24"
+                        android:drawablePadding="15dp"/>
+
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/signup_username"
+                        android:background="@drawable/edittext_boarder"
+                        android:layout_marginTop="15dp"
+                        android:padding="10dp"
+                        android:hint="Username"
+                        android:textColorHint="@color/red"
+                        android:textColor="@color/black"
+                        android:drawableLeft="@drawable/baseline_person_pin_24"
+                        android:drawablePadding="15dp"/>
+
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/signup_email"
+                        android:background="@drawable/edittext_boarder"
+                        android:layout_marginTop="15dp"
+                        android:padding="10dp"
+                        android:hint="Email"
+                        android:textColorHint="@color/red"
+                        android:textColor="@color/black"
+                        android:drawableLeft="@drawable/baseline_email_24"
+                        android:drawablePadding="15dp"/>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <EditText
+                            android:id="@+id/signup_password"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="15dp"
+                            android:background="@drawable/edittext_boarder"
+                            android:drawableLeft="@drawable/baseline_lock_24"
+                            android:drawablePadding="15dp"
+                            android:ems="10"
+                            android:hint="Password"
+                            android:inputType="textPassword"
+                            android:padding="10dp"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/red"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <ImageButton
+                            android:id="@+id/password_toggle1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginEnd="15dp"
+                            android:background="@null"
+                            android:contentDescription="@string/password_toggle"
+                            android:src="@drawable/baseline_visibility_24"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toTopOf="@id/signup_password" />
+
+                        <EditText
+                            android:id="@+id/signup_confirmPassword"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="75dp"
+                            android:background="@drawable/edittext_boarder"
+                            android:drawableLeft="@drawable/baseline_lock_24"
+                            android:drawablePadding="15dp"
+                            android:ems="10"
+                            android:hint="Confirm Password"
+                            android:inputType="textPassword"
+                            android:padding="10dp"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/red"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <ImageButton
+                            android:id="@+id/password_toggle2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="70dp"
+                            android:layout_marginEnd="15dp"
+                            android:background="@null"
+                            android:contentDescription="@string/password_toggle"
+                            android:src="@drawable/baseline_visibility_24"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toTopOf="@id/signup_password" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <Button
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/signup_button"
+                        android:layout_marginTop="15dp"
+                        android:text="SIGN UP"
+                        android:textSize="18sp"
+                        app:cornerRadius="0dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/loginRedirectText"
+                        android:text="Already have an account? Login"
+                        android:layout_gravity="center"
+                        android:padding="8dp"
+                        android:textSize="16dp"
+                        android:textColor="@color/red"
+                        android:fontFamily="sans-serif-condensed-light"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

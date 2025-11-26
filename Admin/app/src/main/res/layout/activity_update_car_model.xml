@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/idLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ID:"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/modelNameLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Model Name"
+            android:layout_below="@id/idLabel"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/modelNameEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/modelNameLabel"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/priceLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Price"
+            android:layout_below="@id/modelNameEditText"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/priceEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/priceLabel"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/segmentLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Segment"
+            android:layout_below="@id/priceEditText"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/segmentEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/segmentLabel"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/bodyTypeLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Body Type"
+            android:layout_below="@id/segmentEditText"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/bodyTypeEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/bodyTypeLabel"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/transmissionLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Transmission"
+            android:layout_below="@id/bodyTypeEditText"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/transmissionEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/transmissionLabel"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/capacityLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Capacity"
+            android:layout_below="@id/transmissionEditText"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/capacityEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/capacityLabel"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/horsepowerLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Horse Power"
+            android:layout_below="@id/capacityEditText"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/horsepowerEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/horsepowerLabel"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/seatsLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Seats"
+            android:layout_below="@id/horsepowerEditText"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/seatsEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/seatsLabel"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/modelDescriptionLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Model Description"
+            android:layout_below="@id/seatsEditText"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/modelDescriptionEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/modelDescriptionLabel"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/modelImageLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Image Url"
+            android:layout_below="@id/modelDescriptionEditText"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/modelImageEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/modelImageLabel"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/addButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/modelImageEditText"
+            android:layout_marginTop="16dp"
+            android:layout_centerHorizontal="true"
+            android:text="Update"/>
+
+    </RelativeLayout>
+</ScrollView>
